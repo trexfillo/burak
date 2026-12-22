@@ -7,3 +7,10 @@
 
 // const person: string = "Martin";
 // const count: number = 100;
+
+
+// Architectural pattern: MVC, DI (Dependency Injection), MVP
+
+// MVC = Model View Controller
+
+// Design pattern: Middleware, Decorator
