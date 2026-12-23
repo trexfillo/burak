@@ -9,9 +9,23 @@ console.log("TRAIN AREA!!!\n\n\n");
         MASALAN: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, {number: 2, square: 4}, {number: 3, square: 9}];
 */
 
+interface squared {
+    number: number;
+    square: number;
+};
+
+function getSquareNumbers(arr : number[]): squared[] {
+    const squaredArr : squared[] = [];
+
+    for (let i = 0; i < arr.length; i++) {
+        squaredArr.push({number: arr[i], square: arr[i]*arr[i]});
+    }
+
+    return squaredArr;
+};
 
 
-
+console.log("Result:", getSquareNumbers([1, 2, 3]));
 
 
 
