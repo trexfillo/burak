@@ -1,5 +1,7 @@
 import express from "express";
 import path from "path";
+import router from "./router";
+import routerAdmin from "./routerAdmin";
 
 /** 1-ENTRANCE **/
 const app = express();
@@ -14,5 +16,7 @@ app.set("view engine", "ejs");
 /** 3-VIEWS **/
 
 /** 4-ROUTES **/
+app.use("/admin", routerAdmin); // SSR => EJS
+app.use("/", router);           // SPA => React
 
 export default app;
